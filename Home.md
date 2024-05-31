@@ -35,13 +35,14 @@ Type this instead: `npm install -g pnpm@8.15.8` and update that later... eventua
 
 ***
 
-Pushing changes to git
-Make sure you are in the colorcubes directory
-git add .
-git commit -m "<description of the changes you made>"
-git push
+* Pushing changes to git
+* _**Make sure you are in the colorcubes directory**_
+* If necessary Ctrl+C to quit `pnpm run dev` env
+* `git add .`
+* `git commit -m "<description of the changes you made>"`
+* `git push`
 this may fail if there are changes made by someone else that you have not pulled.
-try git pull --rebase, then git push again
+try `git pull --rebase`, then `git push` again
  
 
 *** Install VS Code and point it to the lib/repo
