@@ -10,6 +10,9 @@
 * `dir`
 * `cd directoryname`
 * `corepack up`
+ 
+![image](https://github.com/Neilitlib/SimpleDevEnv/assets/156208958/f890f972-e2c4-4784-b273-26ca0539cbd1)
+
 * `pnpm install`
 * `pnpm run dev`
 
