@@ -14,14 +14,16 @@
 ![image](https://github.com/Neilitlib/SimpleDevEnv/assets/156208958/f890f972-e2c4-4784-b273-26ca0539cbd1)
 
 * `pnpm install`
+![image](https://github.com/Neilitlib/SimpleDevEnv/assets/156208958/7715e589-d580-4b1b-ab67-d00429f70ad2)
+
 
 If this shit happens:
 ![image](https://github.com/Neilitlib/SimpleDevEnv/assets/156208958/67a8ad8c-68d9-4845-9fab-35e48b320c7f)
-Type this instead: `npm install -g pnpm@8.15.8` and update that shit later... eventually.... possibly never until it breaks.
+Type this instead: `npm install -g pnpm@8.15.8` and update that later... eventually.... possibly never until it breaks.
 
 * `pnpm run dev`
 
-* Updating after changes have been made remotely
+* Updating after changes have been made remotely (if fellow dev pushes changes, and i want to see them run this)
 * `git pull --rebase`
 * `pnpm install`
 * `pnpm run dev`
