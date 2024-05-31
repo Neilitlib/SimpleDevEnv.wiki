@@ -7,6 +7,8 @@
 * update if needed
 * download the code from github `git clone https://github.com/username/reponame`
 * change directory to code folder
+* `dir`
+* `cd directoryname`
 * `corepack up`
 * `pnpm install`
 * `pnpm run dev`
