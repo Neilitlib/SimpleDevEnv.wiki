@@ -36,7 +36,7 @@ Type this instead: `npm install -g pnpm@8.15.8` and update that later... eventua
 ***
 
 * Pushing changes to git
-* _**Make sure you are in the colorcubes directory**_
+* _**Make sure you are in the c:\users\username\foldername directory**_
 * If necessary Ctrl+C to quit `pnpm run dev` env
 * `git add .`
 * `git commit -m "<description of the changes you made>"`
