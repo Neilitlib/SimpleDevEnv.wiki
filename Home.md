@@ -46,3 +46,11 @@ try `git pull --rebase`, then `git push` again
  
 
 *** Install VS Code and point it to the lib/repo
+
+
+***
+
+
+* discard local changes `git reset --hard HEAD`
+* clean working dir by removing untracked files and directories ` git clean -df`
+* run `git pull --rebase`
